@@ -1,0 +1,21 @@
+============================================================
+CSMSM Spatial IPD Simulation - Summary Report
+============================================================
+
+--- Experiment A: CSMSM vs TFT (50% initial) ---
+  Initial CSMSM ratio: 50%
+  TFT extinction generation: 10
+  Final CSMSM avg payoff (weighted avg): 912.1038
+  Final Master avg payoff: 1670.7493
+  Final Slave avg payoff: 586.8539
+
+--- Experiment B: CSMSM vs Various Opponents (20% initial) ---
+  CSMSM vs AllC: Final CSMSM = 100.0% -> WIN
+  CSMSM vs AllD: Final CSMSM = 100.0% -> WIN
+  CSMSM vs TFT: Final CSMSM = 100.0% -> WIN
+  CSMSM vs TFTT: Final CSMSM = 100.0% -> WIN
+  CSMSM vs Grim: Final CSMSM = 100.0% -> WIN
+
+============================================================
+End of Report
+============================================================
